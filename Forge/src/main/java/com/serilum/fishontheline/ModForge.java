@@ -1,7 +1,7 @@
 package com.serilum.fishontheline;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.fishontheline.forge.config.IntegrateForgeConfig;
 import com.serilum.fishontheline.forge.events.ForgeFishOnTheLineEvent;
 import com.serilum.fishontheline.util.Reference;

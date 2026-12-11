@@ -1,7 +1,7 @@
 package com.serilum.fishontheline.events;
 
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.fishontheline.config.ConfigHandler;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
